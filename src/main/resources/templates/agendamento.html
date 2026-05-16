@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Agendar Consulta</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Agendar Consulta</h1>
+
+        <form action="/salvar" method="post">
+
+            <label>Nome do Paciente:</label>
+
+            <br><br>
+
+            <input type="text" name="nomePaciente">
+
+            <br><br>
+
+            <label>Data da Consulta:</label>
+
+            <br><br>
+
+            <input type="date" name="dataConsulta">
+
+            <br><br>
+
+            <label>Horário:</label>
+
+            <br><br>
+
+            <input type="time" name="horario">
+
+            <br><br>
+
+            <label>Tipo de Consulta:</label>
+
+            <br><br>
+
+            <select name="tipoConsulta">
+
+                <option>Avaliação</option>
+
+                <option>Atendimento</option>
+
+            </select>
+
+            <br><br>
+
+            <button type="submit">
+                Salvar
+            </button>
+
+        </form>
+
+        <br>
+
+        <a href="/" class="botao">
+            Voltar
+        </a>
+
+    </div>
+
+</body>
+
+</html>
